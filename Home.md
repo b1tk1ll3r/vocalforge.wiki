@@ -24,6 +24,7 @@ The following permissions are needed:
 * View Channel
 
 2. Configure your server using the admin commands:
+
 `/setlobby <lobby_name>`
 `/setcategory <category_name>`
 `/settimeout <minutes>`
