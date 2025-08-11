@@ -16,13 +16,14 @@ Users can join a configurable "lobby" voice channel or use a slash command to ge
 - Persistent settings across restarts
 
 ## 📦 Installation & Setup
-1. Invite the bot to your server with the following permissions:
+1. Invite the bot to your server by using the [installer](https://discord.com/oauth2/authorize?client_id=1403851394452291584)
+The following permissions are needed:
 * Manage Channels
 * Move Members
 * Connect / Speak
 * View Channel
-2. Configure your server using the admin commands:
 
+2. Configure your server using the admin commands:
 `/setlobby <lobby_name>`
 `/setcategory <category_name>`
 `/settimeout <minutes>`
