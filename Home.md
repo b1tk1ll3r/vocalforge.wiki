@@ -1,8 +1,9 @@
-🎙️ VocalForge
+# 🎙️ VocalForge
+
 VocalForge is a multi-guild Discord bot that automatically creates private voice channels on demand.
 Users can join a configurable "lobby" voice channel or use a slash command to get their own space, with full control over access and automatic cleanup when empty.
 
-✨ Features
+## ✨ Features
 - Auto-creation of private voice channels
 - Join lobby to trigger channel creation
 - Slash command creation with /makevc
@@ -12,7 +13,7 @@ Users can join a configurable "lobby" voice channel or use a slash command to ge
 - Multi-guild support in one bot instance
 - Persistent settings across restarts
 
-📦 Installation & Setup
+## 📦 Installation & Setup
 1. Invite the bot to your server with the following permissions:
 * Manage Channels
 * Move Members
@@ -31,10 +32,10 @@ Users can join a configurable "lobby" voice channel or use a slash command to ge
 * Join the lobby
 * Or use /makevc directly
 
-📜 [Commands](https://github.com/b1tk1ll3r/vocalforge/wiki/Home/Commands)
+## 📜 [Commands](https://github.com/b1tk1ll3r/vocalforge/wiki/Home/Commands)
 See: Commands (full list and usage)
 
-🛠 Development
+## 🛠 Development
 * Written in Go with [discordgo](https://github.com/bwmarrin/discordgo)
 * Uses JSON storage for per-guild configuration
 * Tested for multi-guild, single-instance deployment
