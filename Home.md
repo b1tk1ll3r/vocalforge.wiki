@@ -36,7 +36,7 @@ The following permissions are needed:
 * Join the lobby
 * Or use /makevc directly
 
-## 📜 [Commands](https://github.com/b1tk1ll3r/vocalforge/wiki/Home/Commands)
+## 📜 [Commands](https://github.com/b1tk1ll3r/vocalforge/wiki/Commands)
 See: Commands (full list and usage)
 
 ## 🛠 Development
