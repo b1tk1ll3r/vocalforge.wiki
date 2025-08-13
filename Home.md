@@ -17,6 +17,7 @@ Users can join a configurable "lobby" voice channel or use a slash command to ge
 
 ## 📦 Installation & Setup
 1. Invite the bot to your server by using the [installer](https://discord.com/oauth2/authorize?client_id=1403851394452291584)
+
 The following permissions are needed:
 * Manage Channels
 * Move Members
