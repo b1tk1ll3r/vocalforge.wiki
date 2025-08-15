@@ -26,6 +26,8 @@ The following permissions are needed:
 
 **Optional but recommended**: Invite the News-Bot to your server by using the [installer](https://discord.com/oauth2/authorize?client_id=1405569391654866944)
 
+Join our Discord for Support: [Join](https://discord.gg/Be7QukGZVA)
+
 2. Configure your server using the admin commands:
 
 `/setlobby <lobby_name>`
