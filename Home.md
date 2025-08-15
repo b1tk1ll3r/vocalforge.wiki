@@ -24,6 +24,8 @@ The following permissions are needed:
 * Connect / Speak
 * View Channel
 
+**Optional but recommended**: Invite the News-Bot to your server by using the [installer](https://discord.com/oauth2/authorize?client_id=1405569391654866944)
+
 2. Configure your server using the admin commands:
 
 `/setlobby <lobby_name>`
